@@ -1,0 +1,1 @@
+{"before": {"model": {"name": "base", "temperature": 0.5}, "runtime": {"timestamp": "old"}, "limit": 12}, "after": {"model": {"name": "base", "temperature": 0.7}, "runtime": {"timestamp": "new"}, "limit": 6}, "ignore": ["/runtime/timestamp"], "allowed": ["/model/temperature"]}
