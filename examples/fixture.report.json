@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "summary": {
+    "changes": 3,
+    "unexpected": 1,
+    "ignored": 1,
+    "allowed": 1
+  },
+  "details": {
+    "visible": [
+      {
+        "path": "/limit",
+        "kind": "replace",
+        "status": "unexpected",
+        "before": 12,
+        "after": 6
+      },
+      {
+        "path": "/model/temperature",
+        "kind": "replace",
+        "status": "allowed",
+        "before": 0.5,
+        "after": 0.7
+      },
+      {
+        "path": "/runtime/timestamp",
+        "kind": "replace",
+        "status": "ignored",
+        "before": "old",
+        "after": "new"
+      }
+    ],
+    "all": [
+      {
+        "path": "/limit",
+        "kind": "replace",
+        "status": "unexpected",
+        "before": 12,
+        "after": 6
+      },
+      {
+        "path": "/model/temperature",
+        "kind": "replace",
+        "status": "allowed",
+        "before": 0.5,
+        "after": 0.7
+      },
+      {
+        "path": "/runtime/timestamp",
+        "kind": "replace",
+        "status": "ignored",
+        "before": "old",
+        "after": "new"
+      }
+    ]
+  },
+  "artifact": null
+}
