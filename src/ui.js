@@ -18,6 +18,7 @@ function clearResults(message, invalid = false) {
   last = null;
   for (const key of ["download", "artifact", "exportExtra"]) $(key).disabled = true;
   for (const el of [metrics, chart, output, $("diagnostic")]) el.replaceChildren();
+  $("overview").replaceChildren();
   $("resultBlock").hidden = true;
   state.textContent = message;
   state.className = invalid ? "status error" : "status";
@@ -36,6 +37,7 @@ function card(key, value) {
   }
   const node = document.createElement("div");
   node.className = "card";
+  if (!text.title) text.title = text.textContent;
   node.append(label, text);
   return node;
 }
@@ -50,6 +52,7 @@ function run() {
     chart.innerHTML = render(r);
     $("diagnostic").innerHTML = renderRules(extra);
     output.textContent = JSON.stringify(r, null, 2);
+    drawOverview(data, r, extra);
     $("resultBlock").hidden = false;
     pendingRaw = false;
 
@@ -117,5 +120,50 @@ $("file").addEventListener("change", async () => {
   }
 });
 
+// Build the overview from the same analysis that drives the downloadable report.
+// Insert source values as text, even when a label happens to contain markup.
+function drawOverview(data, report, extra) {
+  const target = $("overview");
+  target.replaceChildren();
+  const { details, summary } = report;
+  function item(parent, tag, cls, text) {
+    const el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text !== undefined) el.textContent = String(text);
+    parent.append(el);
+    return el;
+  }
+  const heading = item(target, "div", "viewhead");
+  function caption(name, note) {
+    item(heading, "h3", "", name);
+    item(heading, "span", "viewnote", note);
+  }
+
+  const filtered = details.visible;
+  caption(
+    "Policy decisions",
+    filtered.length > 5 ? "First 5 changes" : filtered.length + " in view",
+  );
+  const tree = item(target, "div", "tree");
+  if (!filtered.length) item(tree, "p", "helper", "No changes match the current view.");
+  for (const change of filtered.slice(0, 5)) {
+    const branch = item(tree, "div", "branch");
+    item(branch, "code", "", change.path || "(root)");
+    item(
+      branch,
+      "span",
+      "chip " +
+        (change.status === "unexpected" ? "alert" : change.status === "ignored" ? "special" : ""),
+      change.status,
+    );
+    const delta = item(branch, "div", "delta");
+    const clip = (v) => (v === undefined ? "—" : JSON.stringify(v).slice(0, 100));
+    item(delta, "code", "", clip(change.before));
+    item(delta, "i", "", "→");
+    item(delta, "code", "", clip(change.after));
+  }
+}
+
+$("openFile").addEventListener("click", () => $("file").click());
 window.analyze = analyze;
 setSample(samples.fixture, "fixture");

@@ -1,22 +1,26 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="PointerChangeGate · Surface changes outside the paths you approved." width="730">
-
-**Surface changes outside the paths you approved.**
-
-<img src="assets/badges.svg" alt="Node.js 22+ · 0BSD">
+<img src="assets/banner.svg" width="100%" alt="PointerChangeGate · Which change escaped the policy?">
 
 **English** · [简体中文](README.zh-CN.md) · [Download ZIP](https://github.com/llwwx/PointerChangeGate/archive/refs/heads/main.zip) · [CI](https://github.com/llwwx/PointerChangeGate/actions/workflows/ci.yml) · [Issues](https://github.com/llwwx/PointerChangeGate/issues)
+
+**Compare JSON configurations by path. See which edits slip past the rules and which ignore rules mask an allowance.**
+
+</div>
+
+> **One-minute demo** · [Download and extract the ZIP](https://github.com/llwwx/PointerChangeGate/archive/refs/heads/main.zip), open [index.html](index.html) and select **Example A · Policy checks**. Everything runs offline.
+>
+> Review two JSON snapshots. In Example A, changing `limit` from 12 to 6 leaves **1 unexpected change** after the temperature and timestamp rules match. Add `/limit` to `allowed` and run again to see zero unexpected changes.
+
+Rules match whole pointer segments in the supplied snapshots. Arrays are compared by index. [See the input](examples/fixture.json) · [Check the result](examples/rule-coverage.json)
+
+<a href="assets/demo.png"><img src="assets/demo.png" alt="The temperature is allowed and the timestamp is ignored. The limit still needs review." width="100%"></a>
+
+<div align="center">
 
 [Why it helps](#why-it-helps) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Input and output](#input-and-output) · [Limits](#limits) · [Development](#development) · [License](#license)
 
 </div>
-
-**One-minute demo** · [Download and extract the ZIP](https://github.com/llwwx/PointerChangeGate/archive/refs/heads/main.zip), open [index.html](index.html) and select **Example A**. The page runs locally in your browser.
-
-Review two JSON snapshots. In Example A, changing `limit` from 12 to 6 leaves **1 unexpected change** after the temperature and timestamp rules match. Add `/limit` to `allowed` and run again to see zero unexpected changes.
-
-Rules match whole pointer segments in the supplied snapshots. Arrays are compared by index. [See the input](examples/fixture.json) · [Check the result](examples/rule-coverage.json)
 
 ## Why it helps
 
@@ -32,7 +36,9 @@ A small configuration change can arrive alongside routine timestamps. Example A 
 
 1. [Download and extract the ZIP](https://github.com/llwwx/PointerChangeGate/archive/refs/heads/main.zip). Open [index.html](index.html) **from the extracted folder**. The single page runs offline without Node.js, an account or a server.
 2. Select **Unexpected only**. **Example A** keeps `/limit`. In **Example B**, the literal key `a/b` is ignored as `/a~1b`, while the nested `/a/b` still appears.
-3. Use **Open local JSON** or edit the JSON directly, then click **Analyze**. **Download report** saves `report.json`.
+3. Use **Open JSON** or edit the JSON directly, then click **Analyze**. **Download report** saves `report.json`.
+
+**Reading the view** · Follow each path from its old value to the new one. Use the policy details to check whether an ignored path also matched an allowance.
 
 [Example A](examples/fixture.json) · [Example B](examples/variant.json) · [Browser screenshot](assets/demo.png)
 
@@ -124,6 +130,8 @@ The recursive walk stops beyond depth 80 or 20,000 changes. Array moves are not 
 The examples are synthetic. Files opened in the browser are limited to 3,000,000 bytes. Data stays in the tab until you save a report. Reports may contain your input values. Use distinct JSON keys and finite numbers. The editor uses JavaScript `JSON.parse` and duplicate keys keep the last value.
 
 ## Development
+
+<img src="assets/badges.svg" alt="Node.js 22+ · 0BSD">
 
 [CI](.github/workflows/ci.yml) covers Node.js 22 and 24 on Linux, Windows and macOS. No packages are required.
 

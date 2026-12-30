@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344" role="img" aria-labelledby="title" lang="zh-CN">
 <title id="title">三处替换，三种处理结果 允许 /model/temperature 变更后，/limit 仍须审阅。</title>
-<defs><linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#0a1423"/><stop offset="1" stop-color="#14263a"/></linearGradient></defs>
-<rect x="0" y="0" width="960" height="344" rx="18" fill="url(#bg)" stroke="none" opacity="1"/>
-<text x="34" y="45" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26.00" font-weight="650" letter-spacing="0" fill="#f6f9ff">三处替换，三种处理结果</text>
-<path d="M35 62L925 62" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<path d="M35 285L925 285" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<rect x="35" y="307" width="4" height="16" rx="2" fill="#b9aaff" stroke="none" opacity="1"/>
-<text x="52" y="321" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.00" font-weight="400" letter-spacing="0" fill="#c2d2e4">允许 /model/temperature 变更后，/limit 仍须审阅。</text>
-<rect x="36" y="82" width="889" height="33" rx="5" fill="#192f48" stroke="none" opacity="1"/>
-<text x="49" y="104" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.00" font-weight="600" letter-spacing="0" fill="#9db3ce">指针</text>
-<text x="369.04" y="104" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.00" font-weight="600" letter-spacing="0" fill="#9db3ce">原值</text>
-<text x="520.17" y="104" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.00" font-weight="600" letter-spacing="0" fill="#9db3ce">新值</text>
-<text x="671.3" y="104" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.00" font-weight="600" letter-spacing="0" fill="#9db3ce">规则</text>
-<path d="M36 166L925 166" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<text x="49" y="146.5" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="600" letter-spacing="0" fill="#f6f9ff">/limit</text>
-<text x="369.04" y="146.5" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="18.00" font-weight="400" letter-spacing="0" fill="#c2d2e4">12</text>
-<text x="520.17" y="146.5" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="18.00" font-weight="400" letter-spacing="0" fill="#f6f9ff">6</text>
-<text x="671.3" y="146.5" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="400" letter-spacing="0" fill="#ff9a9d">意外</text>
-<path d="M36 217L925 217" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<text x="49" y="197.5" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="600" letter-spacing="0" fill="#f6f9ff">/model/temperature</text>
-<text x="369.04" y="197.5" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="18.00" font-weight="400" letter-spacing="0" fill="#c2d2e4">0.5</text>
-<text x="520.17" y="197.5" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="18.00" font-weight="400" letter-spacing="0" fill="#f6f9ff">0.7</text>
-<text x="671.3" y="197.5" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="400" letter-spacing="0" fill="#b9aaff">允许</text>
-<path d="M36 268L925 268" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<text x="49" y="248.5" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="600" letter-spacing="0" fill="#f6f9ff">/runtime/timestamp</text>
-<text x="369.04" y="248.5" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="400" letter-spacing="0" fill="#c2d2e4">old</text>
-<text x="520.17" y="248.5" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="400" letter-spacing="0" fill="#f6f9ff">new</text>
-<text x="671.3" y="248.5" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="400" letter-spacing="0" fill="#9db3ce">忽略</text>
+<defs><linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#0A1B1A"/><stop offset="1" stop-color="#133029"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="344" rx="11" fill="url(#bg)" stroke="none" opacity="1"/>
+<text xml:space="preserve" style="white-space:pre" x="34" y="45" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26.00" font-weight="650" letter-spacing="0" fill="#F2FFF8">三处替换，三种处理结果</text>
+<path d="M35 62L925 62" stroke="#415752" stroke-width="1" stroke-dasharray="none"/>
+<path d="M35 285L925 285" stroke="#415752" stroke-width="1" stroke-dasharray="none"/>
+<rect x="35" y="307" width="4" height="16" rx="2" fill="#65E8AF" stroke="none" opacity="1"/>
+<text xml:space="preserve" style="white-space:pre" x="52" y="321" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.00" font-weight="400" letter-spacing="0" fill="#B6D5C8">允许 /model/temperature 变更后，/limit 仍须审阅。</text>
+<rect x="36" y="82" width="889" height="33" rx="5" fill="#183A30" stroke="none" opacity="1"/>
+<text xml:space="preserve" style="white-space:pre" x="49" y="104" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.00" font-weight="600" letter-spacing="0" fill="#9EBBB0">指针</text>
+<text xml:space="preserve" style="white-space:pre" x="369.04" y="104" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.00" font-weight="600" letter-spacing="0" fill="#9EBBB0">原值</text>
+<text xml:space="preserve" style="white-space:pre" x="520.17" y="104" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.00" font-weight="600" letter-spacing="0" fill="#9EBBB0">新值</text>
+<text xml:space="preserve" style="white-space:pre" x="671.3" y="104" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.00" font-weight="600" letter-spacing="0" fill="#9EBBB0">规则</text>
+<path d="M36 166L925 166" stroke="#415752" stroke-width="1" stroke-dasharray="none"/>
+<text xml:space="preserve" style="white-space:pre" x="49" y="146.5" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="600" letter-spacing="0" fill="#F2FFF8">/limit</text>
+<text xml:space="preserve" style="white-space:pre" x="369.04" y="146.5" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="18.00" font-weight="400" letter-spacing="0" fill="#B6D5C8">12</text>
+<text xml:space="preserve" style="white-space:pre" x="520.17" y="146.5" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="18.00" font-weight="400" letter-spacing="0" fill="#F2FFF8">6</text>
+<text xml:space="preserve" style="white-space:pre" x="671.3" y="146.5" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="400" letter-spacing="0" fill="#FFA9AC">意外</text>
+<path d="M36 217L925 217" stroke="#415752" stroke-width="1" stroke-dasharray="none"/>
+<text xml:space="preserve" style="white-space:pre" x="49" y="197.5" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="600" letter-spacing="0" fill="#F2FFF8">/model/temperature</text>
+<text xml:space="preserve" style="white-space:pre" x="369.04" y="197.5" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="18.00" font-weight="400" letter-spacing="0" fill="#B6D5C8">0.5</text>
+<text xml:space="preserve" style="white-space:pre" x="520.17" y="197.5" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="18.00" font-weight="400" letter-spacing="0" fill="#F2FFF8">0.7</text>
+<text xml:space="preserve" style="white-space:pre" x="671.3" y="197.5" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="400" letter-spacing="0" fill="#65E8AF">允许</text>
+<path d="M36 268L925 268" stroke="#415752" stroke-width="1" stroke-dasharray="none"/>
+<text xml:space="preserve" style="white-space:pre" x="49" y="248.5" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="600" letter-spacing="0" fill="#F2FFF8">/runtime/timestamp</text>
+<text xml:space="preserve" style="white-space:pre" x="369.04" y="248.5" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="400" letter-spacing="0" fill="#B6D5C8">old</text>
+<text xml:space="preserve" style="white-space:pre" x="520.17" y="248.5" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="400" letter-spacing="0" fill="#F2FFF8">new</text>
+<text xml:space="preserve" style="white-space:pre" x="671.3" y="248.5" text-anchor="start" font-family="Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" font-weight="400" letter-spacing="0" fill="#9EBBB0">忽略</text>
 </svg>

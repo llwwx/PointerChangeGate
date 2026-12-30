@@ -1,36 +1,137 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title" lang="zh-CN">
-<title id="title">PointerChangeGate · 找出超出允许路径的配置变更。</title>
-<defs><linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#0a1423"/><stop offset="1" stop-color="#14263a"/></linearGradient></defs>
-<rect x="0" y="0" width="960" height="280" rx="18" fill="url(#bg)" stroke="none" opacity="1"/>
-<path d="M555 0L429 280" stroke="#b9aaff13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M587 0L461 280" stroke="#b9aaff13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M619 0L493 280" stroke="#b9aaff13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M651 0L525 280" stroke="#b9aaff13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M683 0L557 280" stroke="#b9aaff13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M715 0L589 280" stroke="#b9aaff13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M747 0L621 280" stroke="#b9aaff13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M779 0L653 280" stroke="#b9aaff13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M811 0L685 280" stroke="#b9aaff13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M843 0L717 280" stroke="#b9aaff13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M875 0L749 280" stroke="#b9aaff13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M907 0L781 280" stroke="#b9aaff13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M939 0L813 280" stroke="#b9aaff13" stroke-width="1" stroke-dasharray="none"/>
-<path d="M971 0L845 280" stroke="#b9aaff13" stroke-width="1" stroke-dasharray="none"/>
-<rect x="38" y="40" width="25" height="5" rx="2" fill="#b9aaff" stroke="none" opacity="1"/>
-<text x="76" y="48" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.00" font-weight="700" letter-spacing="1.35" fill="#b9aaff">配置审阅</text>
-<text x="36" y="120" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="49.15" font-weight="700" letter-spacing="-1.4" fill="#f6f9ff">PointerChangeGate</text>
-<text x="39" y="166" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22.00" font-weight="400" letter-spacing="0" fill="#c2d2e4">找出超出允许路径的配置变更。</text>
-<rect x="40" y="205" width="138" height="34" rx="17" fill="#192f48" stroke="#2a425e" opacity="1"/>
-<text x="109" y="228" text-anchor="middle" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.00" font-weight="600" letter-spacing="0" fill="#f6f9ff">JSON Pointer</text>
-<rect x="189" y="205" width="86" height="34" rx="17" fill="#192f48" stroke="#2a425e" opacity="1"/>
-<text x="232" y="228" text-anchor="middle" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.00" font-weight="600" letter-spacing="0" fill="#f6f9ff">路径规则</text>
-<rect x="286" y="205" width="86" height="34" rx="17" fill="#192f48" stroke="#2a425e" opacity="1"/>
-<text x="329" y="228" text-anchor="middle" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.00" font-weight="600" letter-spacing="0" fill="#f6f9ff">变更明细</text>
-<rect x="604" y="33" width="320" height="213" rx="14" fill="#0a1727" stroke="#36536e" opacity="1"/>
-<circle cx="632" cy="62" r="5" fill="#b9aaff"/>
-<text x="648" y="67" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.00" font-weight="600" letter-spacing="1" fill="#9db3ce">示例  /  A</text>
-<text x="627" y="136" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="49.00" font-weight="700" letter-spacing="0" fill="#b9aaff">1 / 3</text>
-<text x="629" y="168" text-anchor="start" font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16.00" font-weight="400" letter-spacing="0" fill="#c2d2e4">意外变更 · 示例 A</text>
-<path d="M629 187L898 187" stroke="#2a425e" stroke-width="1" stroke-dasharray="none"/>
-<text x="630" y="220" text-anchor="start" font-family="Consolas, Menlo, DejaVu Sans Mono, Microsoft YaHei, monospace" font-size="15.00" font-weight="400" letter-spacing="0" fill="#9db3ce">fixture.json</text>
+<title id="title">PointerChangeGate · 哪一处变更漏过了规则？</title>
+<defs></defs>
+<rect x="0" y="0" width="960" height="280" rx="0" fill="#0C211C" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="554" cy="8" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="554" cy="42" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="554" cy="76" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="554" cy="110" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="554" cy="144" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="554" cy="178" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="554" cy="212" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="554" cy="246" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="554" cy="280" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="588" cy="8" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="588" cy="42" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="588" cy="76" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="588" cy="110" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="588" cy="144" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="588" cy="178" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="588" cy="212" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="588" cy="246" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="588" cy="280" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="622" cy="8" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="622" cy="42" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="622" cy="76" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="622" cy="110" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="622" cy="144" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="622" cy="178" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="622" cy="212" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="622" cy="246" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="622" cy="280" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="656" cy="8" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="656" cy="42" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="656" cy="76" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="656" cy="110" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="656" cy="144" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="656" cy="178" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="656" cy="212" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="656" cy="246" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="656" cy="280" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="690" cy="8" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="690" cy="42" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="690" cy="76" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="690" cy="110" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="690" cy="144" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="690" cy="178" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="690" cy="212" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="690" cy="246" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="690" cy="280" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="724" cy="8" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="724" cy="42" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="724" cy="76" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="724" cy="110" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="724" cy="144" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="724" cy="178" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="724" cy="212" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="724" cy="246" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="724" cy="280" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="758" cy="8" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="758" cy="42" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="758" cy="76" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="758" cy="110" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="758" cy="144" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="758" cy="178" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="758" cy="212" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="758" cy="246" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="758" cy="280" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="792" cy="8" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="792" cy="42" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="792" cy="76" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="792" cy="110" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="792" cy="144" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="792" cy="178" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="792" cy="212" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="792" cy="246" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="792" cy="280" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="826" cy="8" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="826" cy="42" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="826" cy="76" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="826" cy="110" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="826" cy="144" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="826" cy="178" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="826" cy="212" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="826" cy="246" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="826" cy="280" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="860" cy="8" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="860" cy="42" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="860" cy="76" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="860" cy="110" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="860" cy="144" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="860" cy="178" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="860" cy="212" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="860" cy="246" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="860" cy="280" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="894" cy="8" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="894" cy="42" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="894" cy="76" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="894" cy="110" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="894" cy="144" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="894" cy="178" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="894" cy="212" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="894" cy="246" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="894" cy="280" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="928" cy="8" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="928" cy="42" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="928" cy="76" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="928" cy="110" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="928" cy="144" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="928" cy="178" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="928" cy="212" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="928" cy="246" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<circle cx="928" cy="280" r="1.4" fill="#547060" stroke="none" stroke-width="1" opacity="0.48"/>
+<path d="M551 140H589Q601 140 601 128V63H626" fill="none" stroke="#FFB588" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="628" y="41" width="273" height="44" rx="3" fill="#0C211C" stroke="#FFB588" stroke-width="1" opacity="1"/>
+<circle cx="650" cy="63" r="5" fill="#FFB588" stroke="none" stroke-width="1" opacity="1"/>
+<text x="665" y="68" text-anchor="start" font-family="Cascadia Mono,Consolas,Liberation Mono,Courier New,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#FFB588" xml:space="preserve" style="white-space:pre;">/limit</text>
+<path d="M901 63L973 63" fill="none" stroke="#FFB588" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M551 140H589Q601 140 601 140V140H626" fill="none" stroke="#7EE8B3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="628" y="118" width="273" height="44" rx="3" fill="#0C211C" stroke="#7EE8B3" stroke-width="1" opacity="1"/>
+<circle cx="650" cy="140" r="5" fill="#7EE8B3" stroke="none" stroke-width="1" opacity="1"/>
+<text x="665" y="145" text-anchor="start" font-family="Cascadia Mono,Consolas,Liberation Mono,Courier New,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#7EE8B3" xml:space="preserve" style="white-space:pre;">/model/temperature</text>
+<path d="M901 140L973 140" fill="none" stroke="#7EE8B3" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M551 140H589Q601 140 601 152V217H626" fill="none" stroke="#A5B6FF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="628" y="195" width="273" height="44" rx="3" fill="#0C211C" stroke="#A5B6FF" stroke-width="1" opacity="1"/>
+<circle cx="650" cy="217" r="5" fill="#A5B6FF" stroke="none" stroke-width="1" opacity="1"/>
+<text x="665" y="222" text-anchor="start" font-family="Cascadia Mono,Consolas,Liberation Mono,Courier New,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#A5B6FF" xml:space="preserve" style="white-space:pre;">/runtime/timestamp</text>
+<path d="M901 217L973 217" fill="none" stroke="#A5B6FF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="527" y="116" width="46" height="48" rx="6" fill="#154735" stroke="#65E8AF" stroke-width="1" opacity="1"/>
+<text x="550" y="147" text-anchor="middle" font-family="Cascadia Mono,Consolas,Liberation Mono,Courier New,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,monospace" font-size="21" font-weight="600" letter-spacing="0" fill="#65E8AF" xml:space="preserve" style="white-space:pre;">{}</text>
+<g transform="translate(39 27) scale(0.92)" color="#65E8AF" fill="none" stroke="#65E8AF" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H4v24h4M24 4h4v24h-4M10 11l5 5-5 5M18 21h4"/></g>
+<text x="82" y="48" text-anchor="start" font-family="Cascadia Mono,Consolas,Liberation Mono,Courier New,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,monospace" font-size="15" font-weight="650" letter-spacing="2" fill="#65E8AF" xml:space="preserve" style="white-space:pre;">配置审查</text>
+<text x="38" y="128" text-anchor="start" font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="54" font-weight="680" letter-spacing="-1.6" fill="#F2FFF8" xml:space="preserve" style="white-space:pre;">PointerChangeGate</text>
+<text x="41" y="171" text-anchor="start" font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="24" font-weight="400" letter-spacing="0" fill="#B6D5C8" xml:space="preserve" style="white-space:pre;">哪一处变更漏过了规则？</text>
+<path d="M42 212L78 212" fill="none" stroke="#65E8AF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="42" y="248" text-anchor="start" font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#B6D5C8" xml:space="preserve" style="white-space:pre;">检查未授权的上限变动</text>
+<text x="234" y="248" text-anchor="start" font-family="Cascadia Mono,Consolas,Liberation Mono,Courier New,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,monospace" font-size="17" font-weight="600" letter-spacing="0" fill="#65E8AF" xml:space="preserve" style="white-space:pre;">/limit</text>
 </svg>

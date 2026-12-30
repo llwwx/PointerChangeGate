@@ -1,22 +1,26 @@
 <div align="center">
 
-<img src="assets/banner.zh-CN.svg" alt="PointerChangeGate · 找出超出允许路径的配置变更。" width="730">
-
-**找出超出允许路径的配置变更。**
-
-<img src="assets/badges.zh-CN.svg" alt="Node.js 22+ · 0BSD">
+<img src="assets/banner.zh-CN.svg" width="100%" alt="PointerChangeGate · 哪一处变更漏过了规则？">
 
 [English](README.md) · **简体中文** · [下载 ZIP](https://github.com/llwwx/PointerChangeGate/archive/refs/heads/main.zip) · [CI](https://github.com/llwwx/PointerChangeGate/actions/workflows/ci.yml) · [反馈问题](https://github.com/llwwx/PointerChangeGate/issues)
+
+**按 JSON Pointer 对比配置，找出未获允许的改动、闲置规则和被忽略策略遮蔽的路径。**
+
+</div>
+
+> **1 分钟上手** · [下载并解压](https://github.com/llwwx/PointerChangeGate/archive/refs/heads/main.zip)，双击 [index.html](index.html)，选择 **Example A · Policy checks**。全程离线。
+>
+> 比较两份 JSON 配置。示例 A 中温度、时间戳规则各命中一次，`limit` 从 12 变为 6，留下 **1 项意外变更**。将 `/limit` 加到 `allowed` 后重新运行，意外变更数变为 0。
+
+规则按完整指针段匹配当前快照，数组按下标比较。 [查看输入](examples/fixture.json) · [核对结果](examples/rule-coverage.json)
+
+<a href="assets/demo.png"><img src="assets/demo.png" alt="温度变动已允许，时间戳被忽略，仍需审查上限变动。" width="100%"></a>
+
+<div align="center">
 
 [使用场景](#使用场景) · [快速开始](#快速开始) · [计算方法](#计算方法) · [输入与输出](#输入与输出) · [适用边界](#适用边界) · [开发验证](#开发验证) · [许可](#许可)
 
 </div>
-
-**1 分钟上手** · [下载并解压](https://github.com/llwwx/PointerChangeGate/archive/refs/heads/main.zip)，双击 [index.html](index.html)，选择 **Example A**。全程在浏览器本地运行。
-
-比较两份 JSON 配置。示例 A 中温度、时间戳规则各命中一次，`limit` 从 12 变为 6，留下 **1 项意外变更**。将 `/limit` 加到 `allowed` 后重新运行，意外变更数变为 0。
-
-规则按完整指针段匹配当前快照，数组按下标比较。 [查看输入](examples/fixture.json) · [核对结果](examples/rule-coverage.json)
 
 ## 使用场景
 
@@ -32,7 +36,9 @@
 
 1. [下载并解压 ZIP](https://github.com/llwwx/PointerChangeGate/archive/refs/heads/main.zip)，在解压目录内双击 [index.html](index.html)。页面可独立离线运行，无需安装 Node.js、注册账号或启动服务器。
 2. 选择 **Unexpected only**。**Example A** 留下 `/limit`。**Example B** 用 `/a~1b` 忽略字面键 `a/b`，嵌套路径 `/a/b` 仍然可见。
-3. 用 **Open local JSON** 载入本地 JSON，也可直接修改输入框。点击 **Analyze**，再用 **Download report** 保存 `report.json`。
+3. 用 **Open JSON** 载入本地 JSON，也可直接修改输入框。点击 **Analyze**，再用 **Download report** 保存 `report.json`。
+
+**读图提示** · 沿各条路径核对新旧值，再用规则明细检查已忽略的路径是否也命中了允许规则。
 
 [示例 A](examples/fixture.json) · [示例 B](examples/variant.json) · [浏览器截图](assets/demo.png)
 
@@ -124,6 +130,8 @@ if (r.summary.unexpected !== 1 || r.details.all[0].path !== "/limit") process.ex
 示例使用合成数据。浏览器打开的文件上限为 3,000,000 字节。输入在当前标签页内处理，导出的报告可能包含输入值。请使用唯一的 JSON 键和有限数值。编辑器使用 JavaScript 的 `JSON.parse`，重复键只保留最后一个值。
 
 ## 开发验证
+
+<img src="assets/badges.zh-CN.svg" alt="Node.js 22+ · 0BSD">
 
 [CI](.github/workflows/ci.yml) 覆盖 Linux、Windows、macOS 及 Node.js 22、24，无需安装第三方包。
 
