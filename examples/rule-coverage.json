@@ -1,0 +1,22 @@
+{
+  "unused": 0,
+  "masked": 0,
+  "rules": [
+    {
+      "policy": "ignore",
+      "pointer": "/runtime/timestamp",
+      "matched": 1,
+      "shadowed": 0,
+      "active": 1,
+      "duplicate": false
+    },
+    {
+      "policy": "allowed",
+      "pointer": "/model/temperature",
+      "matched": 1,
+      "shadowed": 0,
+      "active": 1,
+      "duplicate": false
+    }
+  ]
+}

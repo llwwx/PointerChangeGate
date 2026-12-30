@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.zh-CN.svg" alt="PointerChangeGate · 找出超出允许路径的配置变更。" width="960">
+<img src="assets/banner.zh-CN.svg" alt="PointerChangeGate · 找出超出允许路径的配置变更。" width="730">
 
 **找出超出允许路径的配置变更。**
 
@@ -11,6 +11,12 @@
 [使用场景](#使用场景) · [快速开始](#快速开始) · [计算方法](#计算方法) · [输入与输出](#输入与输出) · [适用边界](#适用边界) · [开发验证](#开发验证) · [许可](#许可)
 
 </div>
+
+**1 分钟上手** · [下载并解压](https://github.com/llwwx/PointerChangeGate/archive/refs/heads/main.zip)，双击 [index.html](index.html)，选择 **Example A**。全程在浏览器本地运行。
+
+比较两份 JSON 配置。示例 A 中温度、时间戳规则各命中一次，`limit` 从 12 变为 6，留下 **1 项意外变更**。将 `/limit` 加到 `allowed` 后重新运行，意外变更数变为 0。
+
+规则按完整指针段匹配当前快照，数组按下标比较。 [查看输入](examples/fixture.json) · [核对结果](examples/rule-coverage.json)
 
 ## 使用场景
 
@@ -31,6 +37,18 @@
 [示例 A](examples/fixture.json) · [示例 B](examples/variant.json) · [浏览器截图](assets/demo.png)
 
 <img src="assets/demo.zh-CN.svg" alt="Node.js · fixture.json · 意外变更 · 示例 A" width="960">
+
+### 逐条核对规则命中情况
+
+在 **Example A** 下点击 **Save rule-coverage.json**，即可单独下载[示例明细](examples/rule-coverage.json)。**Download report** 仍导出原版 v1 报告。
+
+`matched` 统计规则本身及其下级路径的变更。`active` 排除被 `ignore` 遮蔽的放行项。同优先级的规则可重复命中同一变更。`duplicate` 标记同一列表内的重复项。整体增删的子树只按报告中的父路径计数。本次未使用的规则在其他比较中仍可能有用。
+
+用 Node.js 22 或更高版本在仓库根目录调用 `ruleCoverage`，核对示例 A 的 `rules[1].active`，预期输出 `1`。
+
+```sh
+node -p "require('./core.cjs').ruleCoverage(require('./examples/fixture.json')).rules[1].active"
+```
 
 ## 计算方法
 
